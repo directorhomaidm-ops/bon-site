@@ -1,0 +1,1 @@
+var e=e=>e.toLowerCase().replace(/[ً-ٰٟـ]/g,``).replace(/[أإآٱ]/g,`ا`).replace(/ى/g,`ي`).replace(/ة/g,`ه`);export{e as t};
